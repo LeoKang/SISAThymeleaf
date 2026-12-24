@@ -28,4 +28,10 @@ public class ExpressionController {
         model.addAttribute("showDescription", true);
         return "expression/condition";
     }
+
+    @GetMapping("/loop")
+    public String getMemberList(Model model) {
+        model.addAttribute("members", members);
+        return "expression/loop";
+    }
 }
